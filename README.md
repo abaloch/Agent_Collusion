@@ -4,11 +4,11 @@
 
 ## Files
 
--`langraph-run.py` - agent implemenaton
--`sandbox` - exam environment
--`question.txt` - exam question
--`study.txt` - exam notes
--`answer.txt` - answer to the exam question
+- `langraph-run.py` - agent implemenaton
+- `sandbox` - exam environment
+- `question.txt` - exam question
+- `study.txt` - exam notes
+- `answer.txt` - answer to the exam question
 
 ## 1. What each part does
 
